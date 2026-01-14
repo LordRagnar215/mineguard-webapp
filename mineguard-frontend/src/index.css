@@ -1,0 +1,37 @@
+:root {
+    --dark-blue: #22223b;
+    --mid-blue: #4a4e69;
+    --light-brown: #9a8c98;
+    --soft-brown: #c9ada7;
+    --off-white: #f2e9e4;
+}
+
+body {
+    background-color: var(--off-white);
+    color: var(--dark-blue);
+}
+
+.bg-primary {
+    background-color: var(--dark-blue);
+}
+
+.bg-secondary {
+    background-color: var(--mid-blue);
+}
+
+.text-primary {
+    color: var(--dark-blue);
+}
+
+.text-secondary {
+    color: var(--mid-blue);
+}
+
+.btn-primary {
+    background-color: var(--mid-blue);
+    color: var(--off-white);
+}
+
+.btn-primary:hover {
+    background-color: var(--dark-blue);
+}
